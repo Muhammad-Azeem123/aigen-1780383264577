@@ -1,0 +1,47 @@
+/* Basic reset for consistent rendering */
+html, body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden; /* Prevent scrollbars */
+}
+
+/* Container for the entire app */
+.container {
+    display: flex;
+    flex-direction: column; /* Stack message and timestamp vertically */
+    justify-content: center; /* Center content vertically */
+    align-items: center; /* Center content horizontally */
+    width: 100%;
+    height: 100%;
+    background-color: #1a1a1a; /* Dark background for good contrast */
+    color: #ffffff; /* White text */
+    font-family: 'Arial', sans-serif; /* Clear, readable font */
+    text-align: center;
+}
+
+/* Style for the "Hello World!" message */
+.message {
+    font-size: 15vw; /* Responsive font size based on viewport width */
+    font-weight: bold;
+    text-shadow: 4px 4px 8px rgba(0, 0, 0, 0.4); /* Subtle text shadow for depth */
+    margin-bottom: 0.1em; /* Space between message and timestamp */
+}
+
+/* Style for the timestamp */
+.timestamp {
+    font-size: 4vw; /* Responsive font size */
+    font-weight: normal;
+    opacity: 0.8; /* Slightly less prominent than the main message */
+}
+
+/* Ensure the text scales reasonably on very small screens if ever viewed there */
+@media (max-width: 600px) {
+    .message {
+        font-size: 12vw;
+    }
+    .timestamp {
+        font-size: 3vw;
+    }
+}
